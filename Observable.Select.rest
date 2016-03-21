@@ -5,6 +5,7 @@ IObservable<T1>を IObservable<T2>に変換
 - `Observable.Select <https://msdn.microsoft.com/en-us/library/hh244306(v=vs.103).aspx>`_
 
 .. code-block::
+    :language: csharp
 
     using System;
     using System.Xml.Linq;
