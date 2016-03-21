@@ -1,3 +1,5 @@
+- `Observable.Select <./Observable.Select>`_
+
 Welcome to the RxMobile wiki!
 
 IObservable<T1>を IObservable<T2>に変換
