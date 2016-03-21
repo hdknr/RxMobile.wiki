@@ -1,11 +1,13 @@
 Welcome to the RxMobile wiki!
 
-# IObservable<T1>を IObservable<T2>に変換
+IObservable<T1>を IObservable<T2>に変換
+------------------------------------------
 
 - [Observable.Select](https://msdn.microsoft.com/en-us/library/hh244306(v=vs.103).aspx)
 
-~~~
-using System.Reactive.Linq;
+.. code-block::
+
+     using System.Reactive.Linq;
 
 		public static IObservable<string> LoadXmlString(string base_url, string path){
 			var url = base_url + path;
@@ -20,5 +22,4 @@ using System.Reactive.Linq;
 			var str = LoadXmlString (base_url, path);
 			return str.Select (s => XDocument.Parse (s));
 		}
-~~~
 
