@@ -18,6 +18,5 @@ IObservable<T1>を IObservable<T2>に変換
 		}
 
 		public static IObservable<XDocument> LoadXml(string base_url , string path){
-			var str = LoadXmlString (base_url, path);
-			return str.Select (s => XDocument.Parse (s));
+			return LoadXmlString (base_url, path).Select (s => XDocument.Parse (s));
 		}
