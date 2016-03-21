@@ -1,1 +1,1 @@
-- `Observable.Select <./Observable.Select>`_
+- `IObservable<T1>を IObservable<T2>に変換: Observable.Select <./Observable.Select>`_
