@@ -8,6 +8,13 @@ IObservable<T1>を IObservable<T2>に変換
 
      using System.Reactive.Linq;
 
+		public static async Task<string> GetString(string base_url, string path){
+			using (var client = new RestClient (base_url)) {
+				var res = await client.Execute(new RestRequest(path, Method.GET));
+				return 
+					System.Text.Encoding.UTF8.GetString (res.RawBytes, 0, res.RawBytes.Length);
+			}
+		}
 		public static IObservable<string> LoadXmlString(string base_url, string path){
 			var url = base_url + path;
 			return BlobCache.LocalMachine.GetOrFetchObject<string> (
